@@ -86,7 +86,7 @@
     "typescript"
   ],
   "devDependencies": {
-    "@types/chrome": "^0.3.7",
+    "@types/chrome": "^0.3.9",
     "@types/node": "^26.6.6",
     "semver": "^7.8.5",
     "typescript": "^7.0.2"
